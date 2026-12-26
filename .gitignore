@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Exportaciones
+build/
+
+# Recursos de terceros y referencias: no se publican
+Assets/
+Referencias/
+# Mallas copiadas de esos packs (las regeneran los builders de tools/)
+models/extracted/
+
+# Copias de respaldo
+*.bak

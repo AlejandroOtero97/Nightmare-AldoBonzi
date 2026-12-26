@@ -1,0 +1,119 @@
+[gd_resource type="Theme" format=3]
+
+[sub_resource type="StyleBoxEmpty" id="empty"]
+content_margin_top = 1.0
+content_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxFlat" id="window"]
+bg_color = Color(0.17, 0.18, 0.16, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.45, 0.47, 0.42, 1)
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="button"]
+bg_color = Color(0.25, 0.27, 0.23, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.5, 0.52, 0.46, 1)
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="button_hover"]
+bg_color = Color(0.36, 0.38, 0.3, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.85, 0.7, 0.35, 1)
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="track"]
+bg_color = Color(0.07, 0.08, 0.07, 1)
+content_margin_top = 2.0
+content_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="fill"]
+bg_color = Color(0.62, 0.52, 0.26, 1)
+content_margin_top = 2.0
+content_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="tab_on"]
+bg_color = Color(0.25, 0.27, 0.23, 1)
+border_width_top = 2
+border_color = Color(0.85, 0.7, 0.35, 1)
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="tab_off"]
+bg_color = Color(0.11, 0.12, 0.1, 1)
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="tab_page"]
+bg_color = Color(0.13, 0.14, 0.12, 0.6)
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+
+[resource]
+default_font_size = 12
+Button/colors/font_color = Color(0.88, 0.88, 0.84, 1)
+Button/colors/font_focus_color = Color(1, 0.82, 0.4, 1)
+Button/colors/font_hover_color = Color(1, 0.82, 0.4, 1)
+Button/styles/focus = SubResource("button_hover")
+Button/styles/hover = SubResource("button_hover")
+Button/styles/normal = SubResource("button")
+Button/styles/pressed = SubResource("button_hover")
+CheckBox/styles/focus = SubResource("empty")
+CheckBox/styles/hover = SubResource("empty")
+CheckBox/styles/hover_pressed = SubResource("empty")
+CheckBox/styles/normal = SubResource("empty")
+CheckBox/styles/pressed = SubResource("empty")
+HSlider/styles/grabber_area = SubResource("fill")
+HSlider/styles/grabber_area_highlight = SubResource("fill")
+HSlider/styles/slider = SubResource("track")
+MenuItem/base_type = &"Button"
+MenuItem/colors/font_color = Color(0.82, 0.82, 0.8, 1)
+MenuItem/colors/font_focus_color = Color(1, 0.82, 0.4, 1)
+MenuItem/colors/font_hover_color = Color(1, 0.82, 0.4, 1)
+MenuItem/colors/font_pressed_color = Color(1, 0.95, 0.8, 1)
+MenuItem/colors/font_shadow_color = Color(0, 0, 0, 0.9)
+MenuItem/constants/shadow_offset_x = 1
+MenuItem/constants/shadow_offset_y = 1
+MenuItem/font_sizes/font_size = 18
+MenuItem/styles/focus = SubResource("empty")
+MenuItem/styles/hover = SubResource("empty")
+MenuItem/styles/normal = SubResource("empty")
+MenuItem/styles/pressed = SubResource("empty")
+MenuTitle/base_type = &"Label"
+MenuTitle/colors/font_color = Color(0.94, 0.94, 0.9, 1)
+MenuTitle/colors/font_shadow_color = Color(0, 0, 0, 0.9)
+MenuTitle/constants/shadow_offset_x = 2
+MenuTitle/constants/shadow_offset_y = 2
+MenuTitle/font_sizes/font_size = 30
+PanelContainer/styles/panel = SubResource("window")
+TabContainer/colors/font_hovered_color = Color(1, 0.82, 0.4, 1)
+TabContainer/colors/font_selected_color = Color(1, 0.82, 0.4, 1)
+TabContainer/colors/font_unselected_color = Color(0.7, 0.7, 0.66, 1)
+TabContainer/styles/panel = SubResource("tab_page")
+TabContainer/styles/tab_hovered = SubResource("tab_on")
+TabContainer/styles/tab_selected = SubResource("tab_on")
+TabContainer/styles/tab_unselected = SubResource("tab_off")
